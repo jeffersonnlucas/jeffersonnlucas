@@ -52,7 +52,7 @@
 
 <p align="center">
 <a href="https://github.com/aedis-build/aedis-dotnet"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=aedis-build&repo=aedis-dotnet&theme=github_dark&hide_border=true&title_color=C8A24C&icon_color=C8A24C" alt="aedis-dotnet" /></a>
-<a href="https://github.com/aedis-build/aedis-ui"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=aedis-build&repo=aedis-ui&theme=github_dark&hide_border=true&title_color=C8A24C&icon_color=C8A24C" alt="aedis-ui" /></a>
+<a href="https://github.com/aedis-build/aedis-ui"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=aedis-build&repo=aedis-ui&theme=github_dark&v=2&hide_border=true&title_color=C8A24C&icon_color=C8A24C" alt="aedis-ui" /></a>
 <a href="https://github.com/aedis-build/aedis-keycloak"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=aedis-build&repo=aedis-keycloak&theme=github_dark&hide_border=true&title_color=C8A24C&icon_color=C8A24C" alt="aedis-keycloak" /></a>
 <a href="https://github.com/aedis-build/terraform-aws-aedis-vpc"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=aedis-build&repo=terraform-aws-aedis-vpc&theme=github_dark&hide_border=true&title_color=C8A24C&icon_color=C8A24C" alt="terraform-aws-aedis-vpc" /></a>
 </p>
@@ -102,7 +102,7 @@ Ship   → GitOps, canary, rollback
 
 <p align="center">
 <a href="https://github.com/aedis-build/terraform-aws-aedis-agents"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=aedis-build&repo=terraform-aws-aedis-agents&theme=github_dark&hide_border=true&title_color=C8A24C&icon_color=C8A24C" alt="terraform-aws-aedis-agents" /></a>
-<a href="https://github.com/aedis-build/aedis-skills"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=aedis-build&repo=aedis-skills&theme=github_dark&hide_border=true&title_color=C8A24C&icon_color=C8A24C" alt="aedis-skills" /></a>
+<a href="https://github.com/aedis-build/aedis-skills"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=aedis-build&repo=aedis-skills&theme=github_dark&v=2&hide_border=true&title_color=C8A24C&icon_color=C8A24C" alt="aedis-skills" /></a>
 </p>
 
 ## Open source
