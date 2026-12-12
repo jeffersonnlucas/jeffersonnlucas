@@ -131,7 +131,7 @@ Pull request under review at OpenSSF Scorecard: [ossf/scorecard#5348](https://gi
 
 **Learning next**
 
-<img src="assets/stack-learning.svg" height="48" alt="Clojure, RAG, Spring AI" />
+<img src="assets/stack-learning-next.svg" height="48" alt="Clojure, RAG, Spring AI" />
 
 <br><br>
 
