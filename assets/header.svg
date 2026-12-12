@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 230" width="1000" height="230" role="img" aria-label="Jeffersonn Barboza, Cloud and Software Architect"><defs><linearGradient id="wv" x1="0" x2="1"><stop offset="0" stop-color="#121a2c"/><stop offset=".55" stop-color="#1f2e4a"/><stop offset="1" stop-color="#8a6f2e"/></linearGradient></defs>
+<path d="M0 0H1000V170C860 215 720 140 560 175S260 225 0 185Z" fill="url(#wv)"/>
+<text x="500" y="92" text-anchor="middle" fill="#ece5d5" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-weight="800" font-size="46">Jeffersonn Barboza</text>
+<text x="500" y="134" text-anchor="middle" fill="#e7d4a8" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-weight="600" font-size="20">Cloud &amp; Software Architect · Platform Engineering · DevSecOps · Creator of Aedis</text>
+</svg>
